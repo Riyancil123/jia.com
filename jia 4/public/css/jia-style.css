@@ -6464,6 +6464,195 @@ h1, h2, h3, h4, .section-title, .mettl-hero-title {
   }
 }
 
+/* ==========================================================================
+   MOBILE RESPONSIVE FIXES (320px - 768px)
+   ========================================================================== */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .mettl-section {
+    padding: 44px 0;
+  }
+
+  .mettl-hero {
+    padding: 28px 0 36px;
+  }
+
+  .mettl-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 24px;
+    text-align: center;
+  }
+
+  .official-hero-pills,
+  .mettl-hero-actions {
+    justify-content: center;
+  }
+
+  .mettl-hero-title {
+    font-size: clamp(1.75rem, 6.5vw, 2.25rem);
+    line-height: 1.2;
+  }
+
+  .mettl-hero-desc {
+    font-size: 14.5px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .mettl-hero-photo {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+
+  .mettl-trust-strip {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    padding: 16px;
+    text-align: left;
+  }
+
+  .mettl-trust-sep {
+    display: none;
+  }
+
+  .mettl-trust-item strong {
+    font-size: 18px;
+  }
+
+  .section-header-split {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  /* Clean 1-column vertical stack on mobile instead of cramped horizontal flex */
+  .pilar-cards-grid,
+  .video-grid,
+  .program-cards-grid,
+  .official-books-grid,
+  .official-mentors-grid,
+  .mettl-why-grid,
+  .kl-cards-grid,
+  .kl-mission-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow-x: visible !important;
+  }
+
+  .program-pkg-card,
+  .pilar-card,
+  .video-card,
+  .official-pillar-card,
+  .official-book-card,
+  .official-mentor-card {
+    flex: initial !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+
+  .official-book-card,
+  .official-mentor-card {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .eplanner-notebook-cover,
+  .official-book-cover {
+    width: 100%;
+    max-width: 210px;
+    height: auto;
+    min-height: 195px;
+    margin: 0 auto;
+  }
+
+  .official-mentor-photo {
+    width: 100%;
+    max-width: 220px;
+    height: 220px;
+    margin: 0 auto;
+  }
+
+  .mettl-metrics-banner {
+    padding: 44px 0;
+  }
+
+  .mettl-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .mettl-metric-val {
+    font-size: 28px;
+  }
+
+  .mettl-bottom-cta {
+    padding: 40px 0;
+  }
+
+  .mettl-bottom-card {
+    padding: 24px 18px;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .mettl-bottom-card h2 {
+    font-size: 21px;
+  }
+
+  .mettl-bottom-btns {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 560px) {
+  .brand-logo-img {
+    width: 112px;
+    height: 44px;
+  }
+
+  #ctaHeaderBtn {
+    display: none;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .kl-voucher-pills {
+    grid-template-columns: 1fr;
+  }
+
+  .kl-dir-tabs {
+    width: 100%;
+  }
+
+  .kl-dir-tab {
+    font-size: 12px;
+    padding: 7px 12px;
+  }
+}
+
+
 
 
 
