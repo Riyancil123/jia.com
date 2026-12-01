@@ -307,6 +307,7 @@ document.addEventListener('DOMContentLoaded', () => {
       '.mettl-why-card',
       '.mettl-metric-box',
       '.mettl-campus-logo-card',
+      '.mettl-article-card',
       '.mettl-trust-strip',
       '.mettl-bottom-card',
       '.kl-item-card',

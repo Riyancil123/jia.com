@@ -388,7 +388,47 @@
     </div>
   </section>
 
-  <!-- ==================== 8. MITRA & KOLABORASI KAMPUS (DARI BUKU PANDUAN HAL. 2, DI BAWAH YOUTUBE) ==================== -->
+  <!-- ==================== 8. ARTIKEL & WAWASAN TERBARU (CMS BLOG DI BERANDA) ==================== -->
+  <section class="mettl-section mettl-bg-white" id="artikel-beranda">
+    <div class="container">
+      <div class="section-header-split" style="margin-bottom: 32px;">
+        <div class="section-head-text">
+          <div class="official-eyebrow text-purple" style="margin-bottom: 8px;">BLOG &amp; ARTIKEL EDUKASI</div>
+          <h2 class="section-title">Artikel &amp; Strategi Persiapan TKA Terbaru</h2>
+        </div>
+        <button type="button" onclick="switchView('pahami-materi')" class="btn kl-btn-ghost">
+          Lihat Semua Artikel &rsaquo;
+        </button>
+      </div>
+
+      <div class="mettl-articles-grid">
+        @forelse (collect($allArticles)->take(3) as $article)
+          <article class="mettl-article-card" onclick="openBlogModal(@json($article->slug))">
+            <div class="mettl-article-thumb">
+              <img src="{{ $article->thumbnailUrl() }}" alt="{{ $article->title }}" loading="lazy" onerror="this.src='{{ asset('images/blog_thumb_utbk.jpg') }}'">
+              <span class="kl-badge badge-gold mettl-article-cat">{{ $article->category_label ?? 'ARTIKEL' }}</span>
+            </div>
+            <div class="mettl-article-body">
+              <div class="mettl-article-meta">
+                <span>{{ $article->published_date_label ?? 'Terbaru' }}</span>
+                <span>&middot;</span>
+                <span>{{ $article->read_time ?? '3 menit baca' }}</span>
+              </div>
+              <h3 class="mettl-article-title">{{ $article->title }}</h3>
+              <p class="mettl-article-excerpt">{{ $article->excerpt }}</p>
+              <div class="mettl-article-foot">
+                <span class="mettl-article-author">{{ $article->author_name }}</span>
+                <span class="pillar-cta-link">Baca Artikel &rsaquo;</span>
+              </div>
+            </div>
+          </article>
+        @empty
+        @endforelse
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. MITRA & KOLABORASI KAMPUS (DARI BUKU PANDUAN HAL. 2, DI BAWAH YOUTUBE) ==================== -->
   <section class="mettl-section mettl-bg-cream mettl-partners-section" id="mitra">
     <div class="container">
       <div class="section-header-center" style="margin-bottom: 32px;">
