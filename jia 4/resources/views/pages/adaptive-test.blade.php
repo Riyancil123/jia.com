@@ -22,9 +22,6 @@
                     </p>
 
                     <div class="pt-2 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
-                        <a href="#simulasi-adaptive" class="bg-[#ffde59] hover:bg-[#ebd04f] text-[#6c5857] font-black text-sm px-8 py-4 rounded-full shadow-xl shadow-amber-500/25 transition transform hover:-translate-y-0.5 border border-[#ebd04f] text-center">
-                            Mulai Simulasi Tes Adaptif &rsaquo;
-                        </a>
                         <a href="https://admin.jialearning.app" target="_blank" rel="noopener noreferrer" class="px-6 py-4 bg-white border-2 border-[#e2cbf6] text-[#6c5857] rounded-full text-xs font-extrabold shadow-sm hover:bg-[#f5eaf8] transition text-center">
                             Tes Diagnostik Full di LMS
                         </a>
